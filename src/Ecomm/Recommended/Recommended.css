@@ -1,0 +1,30 @@
+.recom-title{
+   margin-top: 6px;
+   color: brown; 
+   font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+.recom{
+  display: flex;
+  margin-left: 20rem;
+  margin-top: 8px;
+  padding: 5px;
+    
+}
+
+.buttons{
+    margin-left: 14px;
+    border: none;
+    background-color: rgb(234, 250, 255);
+    padding: 3px;
+    width: 90px;
+    height: 45px;
+    border-radius: 30px;
+    color: rgb(0, 163, 212);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.buttons:active {
+  background-color: rgb(190, 239, 254);
+   color: rgb(1, 142, 186);
+}

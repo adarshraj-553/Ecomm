@@ -1,0 +1,60 @@
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 20rem;
+    margin-top: 2rem;
+    z-index: -2;
+    
+}
+
+.card{
+  margin: 16px;
+  border: 2.5px solid #41E;
+  padding: 6px; 
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: black;
+}
+
+img {
+  width: 14rem;  
+  margin-bottom: 0.8rem;
+  border-radius: 14px;
+}
+
+.card-title{
+  color: seashell;
+}
+
+.card-review{
+  display: flex;
+  margin-bottom: .8rem;
+  
+
+}
+
+.rating-star{
+  color: gold;
+}
+
+.total-rev{
+  margin-left: 8px;
+  margin-top: 2.5px;
+}
+
+.card-price{
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart{
+  height: 24px;
+  width: 24px;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  color: mediumseagreen;
+  
+}
+
+
+
